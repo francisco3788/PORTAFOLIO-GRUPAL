@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #1e1e2f, #3a3a5a);
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px;
+}
+
+/* NAV */
+nav {
+    text-align: center;
+    background: rgba(0,0,0,0.3);
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+/* SECCIONES */
+section {
+    padding: 30px;
+    margin: 20px;
+}
+
+/* TARJETAS */
+.card {
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* BARRAS */
+.bar {
+    background: #444;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.bar div {
+    height: 10px;
+    background: #00e5ff;
+}
+
+/* ANIMACIÓN */
+.fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s;
+}
+
+.fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+}
